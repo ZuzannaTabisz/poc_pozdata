@@ -1,8 +1,8 @@
-# POZ.DATA — Proof of Concept
+# POZ.DATA - Proof of Concept
 
 *[English version below](#pozdata--proof-of-concept-en)*
 
-Prototyp (PoC) miejskiej platformy danych i **Data Governance** dla Poznania. Projekt demonstruje, jak łączyć rozproszone, „brudne” źródła danych (na przykładzie symulowanych zbiorów ZTM i MPU), automatycznie je czyścić, testować ich jakość, generować Katalog Danych z grafem powiązań (*Data Lineage*) oraz wizualizować dane przestrzenne w przeglądarce.
+Prototyp (PoC) miejskiej platformy danych i **Data Governance** dla Poznania. Projekt demonstruje, jak łączyć rozproszone, źródła danych (na przykładzie symulowanych zbiorów ZTM i MPU), automatycznie je czyścić, testować ich jakość, generować Katalog Danych z grafem powiązań (*Data Lineage*) oraz wizualizować dane przestrzenne w przeglądarce.
 
 ## Główne elementy projektu
 
@@ -90,7 +90,7 @@ Metabase będzie dostępny pod adresem `http://localhost:3000`, a baza PostgreSQ
 
 # POZ.DATA — Proof of Concept
 
-A Proof of Concept (PoC) for a municipal data platform and **Data Governance** setup for the city of Poznań. The project demonstrates how to ingest siloed, "dirty" datasets (simulated ZTM transit and MPU urban planning sources), clean and test them automatically, generate a Data Catalog with **Data Lineage**, and visualize geospatial data in the browser.
+A Proof of Concept (PoC) for a municipal data platform and **Data Governance** setup for the city of Poznań. The project demonstrates how to ingest siloed, datasets (simulated ZTM transit and MPU urban planning sources), clean and test them automatically, generate a Data Catalog with **Data Lineage**, and visualize geospatial data in the browser.
 
 ## Key Components
 
